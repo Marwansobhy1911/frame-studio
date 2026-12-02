@@ -1,0 +1,15 @@
+* text=auto
+
+*.cs text diff=csharp
+*.xaml text
+*.html text
+*.ps1 text eol=crlf
+*.md text
+.gitignore text
+.gitattributes text
+
+*.ico binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary

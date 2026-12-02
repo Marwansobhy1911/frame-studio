@@ -1,0 +1,31 @@
+# Compiled binaries & build artifacts
+FrameStudio.exe
+*.dll
+*.pdb
+*.exe
+*.tmp
+bin/
+obj/
+
+# Local / QA / generated test artifacts
+local/
+TestLab/
+node_modules/
+/*_Issues_Report.pdf
+# The project root doubles as a working album. Public demo assets can live in docs/.
+/*.png
+/*.jpg
+/*.jpeg
+/FrameStudio.zip
+*_framed.png
+*_framed.jpg
+*_framed_*.png
+*_framed_*.jpg
+/New folder/FrameStudio/
+
+# OS & editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+*.user
