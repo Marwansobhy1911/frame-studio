@@ -57,7 +57,7 @@ The script produces `FrameStudio.exe` in the project folder. Local builds are un
 
 ## Test the web edition
 
-The browser smoke test uses generated images so it can run from a fresh clone. Install Node.js and run the following from the project root.
+The [browser smoke test](tests/smoke.cjs) generates two photos, edits one crop and compares the PNGs inside the exported ZIP with their respective previews. This checks that an edit stays with the selected photo through export. The test can run from a fresh clone. Install Node.js and run the following from the project root.
 
 ```sh
 npm install --no-save --package-lock=false playwright
